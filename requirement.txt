@@ -1,0 +1,9 @@
+torch
+torchvision
+gradio
+scikit-learn
+matplotlib
+seaborn
+pillow
+tqdm
+grad-cam
